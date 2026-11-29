@@ -8,7 +8,7 @@ A house illustration built entirely with HTML `div` elements and pure CSS, featu
 - A main container (`#house`) centered on the screen using Flexbox and `100vh`.
 - A chimney (`#chimney`) and smoke elements (`#chimney-smoke-*`) styled with layer control (`z-index`) and opacity.
 - A roof (`#roof`) with angled crossbars (`transform: rotate()`) clipped cleanly via `overflow: hidden`.
-- Windows (`#window-1`, `#window-2`) with internal dividers and glass reflection details.
+- Windows (`#window-1`, `#window-2`) with internal dividers
 - A door (`#door`) anchored to the bottom edge (`bottom: 0`) with a handle detail (`#door-handle`).
 
 ## What I Practiced Here
