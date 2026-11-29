@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #2b2d42;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#house {
+  position: relative;
+  z-index: 2;
+  width: 500px;
+  height: 400px;
+  background-color: #f4a261;
+  border: 3px solid #e76f51;
+}
+
+#chimney {
+  position: absolute;
+  background-color: #e76f51;
+  width: 100px;
+  height: 110px;
+  top: -110px;
+  left: 10px;
+  border-top: 2px solid #705e5e;
+  z-index: 0;
+}
+#chimney-smoke-effect {
+  position: absolute;
+  top: -70px;
+  background-color: #7a78788b;
+  width: 20px;
+  height: 60px;
+  border-radius: 20px;
+  opacity: 0.6;
+  filter: blur(2px);
+}
+#chimney-smoke-left {
+  position: absolute;
+  top: -176px;
+  left: 12px;
+  background-color: #7a78788b;
+  width: 20px;
+  height: 60px;
+  border-radius: 20px;
+  opacity: 0.6;
+  filter: blur(2px);
+}
+#chimney-smoke-middle {
+  position: absolute;
+  top: -176px;
+  left: 50px;
+  background-color: #7a78788b;
+  width: 20px;
+  height: 60px;
+  border-radius: 20px;
+  opacity: 0.6;
+  filter: blur(2px);
+}
+#chimney-smoke-right {
+  position: absolute;
+  top: -176px;
+  left: 90px;
+  background-color: #7a78788b;
+  width: 20px;
+  height: 60px;
+  border-radius: 20px;
+  opacity: 0.6;
+  filter: blur(2px);
+}
+
+#roof {
+  position: absolute;
+  width: 494px;
+  height: 100px;
+  background-color: #fefae0;
+  border-bottom: 2px solid #000000;
+  overflow: hidden;
+}
+
+#window-1 {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+  background-color: #8ecae6;
+  border: 2px solid #000;
+  top: 160px;
+  left: 50px;
+  overflow: hidden;
+}
+
+#window-2 {
+  position: absolute;
+  width: 80px;
+  height: 120px;
+  background-color: #8ecae6;
+  border: 2px solid #000;
+  top: 160px;
+  overflow: hidden;
+  left: 370px;
+}
+#window-line-1 {
+  position: absolute;
+  top: 0px;
+  left: 35px;
+  margin: auto;
+  width: 4px;
+  height: 126px;
+  background-color: white;
+}
+#window-line-2 {
+  position: absolute;
+  top: 30px;
+  left: 0px;
+  width: 2px;
+  height: 70px;
+  transform: rotate(90deg);
+  background-color: white;
+}
+#window-line-3 {
+  position: absolute;
+  top: 0px;
+  left: 35px;
+  margin: auto;
+  width: 4px;
+  height: 126px;
+  background-color: white;
+}
+#window-line-4 {
+  position: absolute;
+  top: 30px;
+  left: 0px;
+  width: 2px;
+  height: 70px;
+  transform: rotate(90deg);
+  background-color: white;
+}
+
+#line-1 {
+  position: absolute;
+  z-index: 1;
+  top: 50px;
+  width: 250px;
+  overflow: hidden;
+  height: 16px;
+  transform: rotate(35deg);
+  background-color: #2a9d8f;
+  border: 2px solid #54426b;
+}
+
+#line-2 {
+  position: absolute;
+  z-index: 1;
+  top: 50px;
+  width: 250px;
+  overflow: hidden;
+  height: 16px;
+  transform: rotate(-35deg);
+  background-color: #2a9d8f;
+  border: 2px solid #54426b;
+}
+#line-3 {
+  position: absolute;
+  z-index: 1;
+  top: 50px;
+  left: 200px;
+  width: 250px;
+  overflow: hidden;
+  height: 16px;
+  transform: rotate(-35deg);
+  background-color: #2a9d8f;
+  border: 2px solid #54426b;
+}
+
+#line-4 {
+  position: absolute;
+  z-index: 1;
+  top: 50px;
+  left: 250px;
+  width: 250px;
+  overflow: hidden;
+  height: 16px;
+  transform: rotate(40deg);
+  background-color: #2a9d8f;
+  border: 2px solid #54426b;
+}
+
+#door {
+  position: absolute;
+  width: 60px;
+  height: 120px;
+  background-color: #6f4e37;
+  bottom: 0;
+  left: 218px;
+  border: 2px solid #fff;
+}
+
+#door-handle {
+  position: absolute;
+  width: 13px;
+  height: 4px;
+  background-color: #ffb703;
+  border: 1px solid #fff;
+  top: 60px;
+  left: 50px;
+}
