@@ -56,6 +56,7 @@ To build a strong foundation in web development, practice every single day, and 
 | **♿ Accessibility Quiz** | Built an accessible HTML/CSS quiz practicing screen-reader-only utilities (`.sr-only`), motion-safe animations (`prefers-reduced-motion`), ARIA landmarks, dynamic sizing (`min()`, `max()`), and custom `:focus` states. | [View Project](https://br4dl4y.github.io/fcc-journey/quiz-web-page/) |
 | **🐉 Tribute Page** | Built a Mortal Kombat tribute page with a dark theme, responsive image sizing (`max-width`, `display: block`, `height: auto`), `drop-shadow` and `text-shadow` effects, and clean typography/spacing. | [View Project](https://br4dl4y.github.io/fcc-journey/tribute-page/) |
 | **🐱 Cat Painting** | Created an illustrated cat using pure CSS, practicing centering with `position: absolute` + `margin: auto` and geometric shapes with transparent `border` tricks. | [View Project](https://br4dl4y.github.io/fcc-journey/cat-painting/) |
+| **🏠 House Painting** | Built a house illustration with pure CSS positioning (`relative`/`absolute`), `z-index` layering, `overflow: hidden`, angled roof elements (`rotate()`), and class/ID organization. | [View Project](https://br4dl4y.github.io/fcc-journey/house-painting/) |
 
 ---
 
