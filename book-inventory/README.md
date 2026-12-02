@@ -6,7 +6,7 @@ A personal styling and layout take on the **Book Inventory** exercise, built fir
 
 This started out as a guided exercise, but once the requirements were covered, I was free to take it wherever I wanted—so I treated it as my own mini-project and went in the direction that made sense to me. Rather than leaving it as a bare table, I experimented with visual hierarchy, spacing, color contrast, and rating indicators.
 
-It is still a small, personal shelf: there are plenty of books missing that I haven't added yet, and plenty of room to keep growing the list over time.
+It is still a small, personal shelf: there are plenty of books missing that I haven't added yet, and plenty of room to keep growing the list over time. Though I'm not sure I will, since I'm close to finally getting my hands on JavaScript.
 
 ## What I Learned About CSS Selectors
 
@@ -23,9 +23,3 @@ Beyond the initial setup, I iterated on the layout and styling in a sandbox envi
 
 * **Horizontal rating alignment:** Switched the rating container to `inline-flex` so the rating pips stay on a single horizontal line instead of wrapping awkwardly when space gets tight.
 * **Breathing room in the table:** Added `box-sizing: border-box`, adjusted table sizing and `border-spacing`, and gave `th` and `td` proper padding so text and status badges don't feel cramped against borders.
-* **Color-coded statuses and contrast:** Paired soft pastel gradients on rows (`read`, `to-read`, `in-progress`) and status pills with a darker background and subtle shadows so the table stands out cleanly while keeping text readable.
-
-## Next Steps
-
-* Add more books across different genres and statuses as my reading list expands.
-* Keep refining responsive spacing and small visual polish details as I revisit the repo.
