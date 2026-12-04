@@ -1,0 +1,89 @@
+html {
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+body {
+  background-color: #181a1f;
+  color: #c7c9cd;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#navbar {
+position: fixed;
+width: 280px;
+height: 100vh;
+overflow-y: auto;
+padding-top: 1.25rem;
+}
+hr {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 1px solid #2d3139;
+}
+.nav-link {
+  text-decoration: none;
+  color: #4ade80;
+  transition: transform 0.3s ease-in;
+  display: inline-block;
+  padding: 0.6rem 0.8rem;
+}
+.nav-link:hover {
+  color: #49c676;
+  text-decoration: underline;
+  transform: translateY(-2px);
+}
+#navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 0.6rem;
+  flex-direction: column;
+  padding: 1rem;
+  background-color: #1c1d1f;
+  border-radius: 5px;
+  border: 1px solid #2d3139;
+  
+}
+#navbar h1 {
+  text-align: center;
+}
+#main-doc {
+  margin-left: 20rem;
+  padding-right: 1.5rem;
+  padding-bottom: 2rem;
+  padding-top: 2rem;
+  height: auto;
+}
+
+.main-section {
+ line-height: 1.4;
+ font-weight: 400;
+ font-size: 1.2em;
+ display: block; 
+ background-color: #22262e; 
+ padding: 1rem; 
+ border-radius: 6px;
+ margin-bottom: 1.2rem;
+}
+code {
+  background-color: #181a1f; padding: 0.75rem 1rem; border-radius: 5px; display: block;
+}
+strong {
+  color: orange;
+}
+  
+@media (max-width: 768px) {
+    #navbar {
+      position: static;
+      width: 100%;
+      height: auto;
+    }
+    #main-doc {
+      margin-left: 0;
+      padding-inline: 1rem;
+    }
+}
+  
