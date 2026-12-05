@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Availability Table</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+ 
+
+  <table>
+    <caption>Weekly Meeting Availability Schedule</caption>
+    <thead>
+      <tr>
+        <th scope="col">Time</th>
+        <th scope="col">Monday</th>
+        <th scope="col">Tuesday</th>
+        <th scope="col">Wednesday</th>
+        <th scope="col">Thursday</th>
+        <th scope="col">Friday</th>
+        <th scope="col">Saturday</th>
+        <th scope="col">Sunday</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="sharp">
+        <th class="time" scope="row">09:00 AM</th>
+        <td class="available-4" aria-label="4 available">Morning Gym</td>
+        <td class="available-3" aria-label="3 available">Inbox Zero</td>
+        <td class="available-5" aria-label="5+ available">Quick Coffee</td>
+        <td class="available-2" aria-label="2 available">Standup Sync</td>
+        <td class="available-4" aria-label="4 available">Walk &amp; Podcast</td>
+        <td class="available-1" aria-label="1 available">Urgent Deploy</td>
+        <td class="available-0" aria-label="0 available">Deadline Crunch</td>
+      </tr>
+      <tr class="half">
+        <th class="time" scope="row">11:30 AM</th>
+        <td class="available-5" aria-label="5+ available">Stretch Break</td>
+        <td class="available-4" aria-label="4 available">Music &amp; Sketch</td>
+        <td class="available-3" aria-label="3 available">Code Review</td>
+        <td class="available-4" aria-label="4 available">Snack &amp; Chat</td>
+        <td class="available-3" aria-label="3 available">Bug Triage</td>
+        <td class="available-2" aria-label="2 available">Client Call</td>
+        <td class="available-1" aria-label="1 available">Server Fire</td>
+      </tr>
+      <tr class="sharp">
+        <th class="time" scope="row">02:00 PM</th>
+        <td class="available-2" aria-label="2 available">Team Meeting</td>
+        <td class="available-5" aria-label="5+ available">Power Nap</td>
+        <td class="available-4" aria-label="4 available">Reading Time</td>
+        <td class="available-3" aria-label="3 available">UI Polish</td>
+        <td class="available-5" aria-label="5+ available">Gaming Session</td>
+        <td class="available-3" aria-label="3 available">Grocery Run</td>
+        <td class="available-2" aria-label="2 available">Planning Sync</td>
+      </tr>
+      <tr class="half">
+        <th class="time" scope="row">04:30 PM</th>
+        <td class="available-3" aria-label="3 available">Docs Writing</td>
+        <td class="available-2" aria-label="2 available">Sprint Retro</td>
+        <td class="available-4" aria-label="4 available">Sunset Walk</td>
+        <td class="available-5" aria-label="5+ available">Couch Chill</td>
+        <td class="available-1" aria-label="1 available">Hotfix Rush</td>
+        <td class="available-0" aria-label="0 available">Full Lockdown</td>
+        <td class="available-3" aria-label="3 available">Meal Prep</td>
+      </tr>
+      <tr class="half">
+        <th class="time" scope="row">7:30 PM</th>
+        <td class="available-3" aria-label="3 available">Meeting</td>
+        <td class="available-2" aria-label="2 available">family time</td>
+        <td class="available-4" aria-label="4 available">reading</td>
+        <td class="available-5" aria-label="5+ available">Couch Chill</td>
+        <td class="available-1" aria-label="1 available">Hotfix Rush</td>
+        <td class="available-0" aria-label="0 available">Intense workout</td>
+        <td class="available-3" aria-label="3 available">dinner.</td>
+      </tr>
+    </tbody>
+  </table>
+  <div id="legend">
+    <span class="legend-title">Availability</span>
+    <div id="legend-gradient"></div>
+    <div class="legend-scale">
+      <span class="busy">Busy</span>
+      <span class="free">Free</span>
+    </div>
+  </div>
+</body>
+
+</html>
