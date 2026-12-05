@@ -60,6 +60,7 @@ To build a strong foundation in web development, practice every single day, and 
 | **📚 Book Inventory** | Styled a reading tracker table using CSS attribute selectors (`^=`, `~=`), `:nth-child()` and descendant vs. element matching, `inline-flex` for horizontal rating alignment, `border-spacing` and cell padding for breathing room, and pastel gradients with dark contrast. | [View Project](https://br4dl4y.github.io/fcc-journey/book-inventory/) |
 | **🎹 Piano** | Built a responsive piano layout using multiple CSS classes (`key`, `black--key`), classic `float: left` and `position: relative` positioning, and `@media` queries (`min-width` / `max-width`) across screen sizes. | [View Project](https://br4dl4y.github.io/fcc-journey/piano/) |
 | **🧠 Human Psychology Documentation** | Built a technical documentation page on human psychology with a fixed left sidebar (`position: fixed`, `100vh`, `overflow-y: auto`), smooth scrolling (`scroll-behavior: smooth`), Flexbox column navigation (`gap`), dark-mode cards, hover transitions, and a `@media (max-width: 768px)` responsive layout. | [View Project](https://br4dl4y.github.io/fcc-journey/human-psychology-docs/) |
+| **🏙️ City Skyline** | Built a responsive CSS cityscape with nested building/window containers, `:root` custom properties overridden inside `@media` queries for a day-to-night shift, `radial-gradient` (`closest-corner circle at 15% 15%`) and `repeating-linear-gradient` patterns, and `border` tricks for angled roofs. | [View Project](https://br4dl4y.github.io/fcc-journey/city-skyline/) |
 
 ---
 
