@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.6;
+  background-color: #3c3c3c;
+  color: #1c1c1c;
+  padding: 24px;
+}
+
+.newspaper-layout {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto 1fr 1fr 1fr;
+  grid-template-areas:
+    "title title title"
+    "feature-article feature-article cover-image"
+    "secondary-article secondary-article cover-image"
+    "small-article1 small-article2 small-article3";
+  max-width: 1100px;
+  gap: 10px;
+  margin: 0 auto;
+  background-color: #696666;
+  color: #fff;
+  overflow: hidden;
+}
+
+.title {
+  grid-area: title;
+  background-color: #1c1c1c;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  padding: 0.75rem 1rem;
+}
+
+.feature-article {
+  grid-area: feature-article;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.cover-image {
+  grid-area: cover-image;
+  padding: 0.5rem 0.75rem 0.5rem 0.25rem;
+}
+
+.small-article1 {
+  grid-area: small-article1;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.small-article2 {
+  grid-area: small-article2;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.small-article3 {
+  grid-area: small-article3;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+}
+
+.secondary-article {
+  grid-area: secondary-article;
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-right: 1px solid rgba(255, 255, 255, 0.25);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.cover-image > img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: grayscale(20%) contrast(1.05);
+  margin-bottom: 0.5rem;
+}
+@media (max-width: 768px) {
+  body {
+    padding: 12px;
+  }
+
+  .newspaper-layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    grid-template-areas:
+      "title"
+      "cover-image"
+      "feature-article"
+      "secondary-article"
+      "small-article1"
+      "small-article2"
+      "small-article3";
+  }
+
+  .cover-image {
+    padding: 0.5rem 0.75rem;
+  }
+
+  .small-article1,
+  .small-article2,
+  .secondary-article {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+  }
+}
