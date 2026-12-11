@@ -65,6 +65,9 @@ To build a strong foundation in web development, practice every single day, and 
 | **🗞️ Magazine** | My first time using **CSS Grid** (`display: grid`, `grid-template-columns`, `minmax()`, `grid-column: 1 / -1`), nested grids, multi-column text (`column-width`), `rem` scaling (`62.5%`), and responsive `@media` queries. | [View Project](https://br4dl4y.github.io/fcc-journey/magazine/) |
 | **🧠 The Attention Daily** | Practiced CSS Grid layout design using `grid-template-areas` as a visual canvas, `grid-area` mappings, `auto` and `fr` row sizing, editorial borders/spacing, and a responsive single-column `@media` layout on how short-form feeds affect focus. | [View Project](https://br4dl4y.github.io/fcc-journey/the-attention-daily/) |
 | **🎧 AuraSound Pro Landing Page** | Built a responsive product landing page for wireless studio headphones using `:root` theme variables, Google Fonts (*Montserrat*, *Stack Sans Headline*), Flexbox navigation (`gap`), smooth anchor scrolling (`scroll-behavior: smooth`, `scroll-margin-top`), embedded YouTube video (`<iframe>`), a two-column CSS Grid pricing section, custom `:focus` styling, and a newsletter signup form. | [View Project](https://br4dl4y.github.io/fcc-journey/product-landing-page/) |
+| **🎡 Ferris Wheel** | Created a rotating Ferris wheel animation with CSS `@keyframes`, absolute positioning, `transform-origin`, and counter-rotating cabins. | [View Project](https://br4dl4y.github.io/fcc-journey/ferris-wheel/) |
+| **🌙 Moon Orbit** | Animated a moon orbiting Earth with Flexbox centering, positioned elements, ordered transforms, CSS `@keyframes`, and `prefers-reduced-motion` support. | [View Project](https://br4dl4y.github.io/fcc-journey/moon-orbit/) |
+| **✅ To-Do List** | Practiced structuring a styled task list with checkbox inputs, associated labels, nested lists, and links. | [View Project](https://br4dl4y.github.io/fcc-journey/to-do-list/) |
 
 ---
 
