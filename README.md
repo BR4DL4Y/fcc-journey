@@ -67,6 +67,7 @@ To build a strong foundation in web development, practice every single day, and 
 | **🎧 AuraSound Pro Landing Page** | Built a responsive product landing page for wireless studio headphones using `:root` theme variables, Google Fonts (*Montserrat*, *Stack Sans Headline*), Flexbox navigation (`gap`), smooth anchor scrolling (`scroll-behavior: smooth`, `scroll-margin-top`), embedded YouTube video (`<iframe>`), a two-column CSS Grid pricing section, custom `:focus` styling, and a newsletter signup form. | [View Project](https://br4dl4y.github.io/fcc-journey/product-landing-page/) |
 | **🎡 Ferris Wheel** | Created a rotating Ferris wheel animation with CSS `@keyframes`, absolute positioning, `transform-origin`, and counter-rotating cabins. | [View Project](https://br4dl4y.github.io/fcc-journey/ferris-wheel/) |
 | **🌙 Moon Orbit** | Animated a moon orbiting Earth with Flexbox centering, positioned elements, ordered transforms, CSS `@keyframes`, and `prefers-reduced-motion` support. | [View Project](https://br4dl4y.github.io/fcc-journey/moon-orbit/) |
+| **🐧 Flappy Penguin** | Created a CSS penguin illustration with layered positioning, custom properties, gradients, transforms, and a waving-arm `@keyframes` animation. | [View Project](https://br4dl4y.github.io/fcc-journey/flappy-penguin/) |
 | **✅ To-Do List** | Practiced structuring a styled task list with checkbox inputs, associated labels, nested lists, and links. | [View Project](https://br4dl4y.github.io/fcc-journey/to-do-list/) |
 
 ---
